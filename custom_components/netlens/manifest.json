@@ -3,10 +3,10 @@
   "name": "Netlens",
   "codeowners": ["@Gatlarf"],
   "config_flow": true,
-  "documentation": "https://github.com/Gatlarf/netlens-ha",
+  "documentation": "https://github.com/codeshrimp-dev/netlens-ha",
   "integration_type": "hub",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/Gatlarf/netlens-ha/issues",
+  "issue_tracker": "https://github.com/codeshrimp-dev/netlens-ha/issues",
   "requirements": [],
   "version": "0.13.0"
 }

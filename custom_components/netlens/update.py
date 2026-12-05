@@ -11,7 +11,7 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from . import NetlensConfigEntry
 from .entity import NetlensHubEntity
 
-CHANGELOG = "https://github.com/Gatlarf/netlens/blob/main/CHANGELOG.md"
+CHANGELOG = "https://github.com/codeshrimp-dev/netlens/blob/main/CHANGELOG.md"
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: NetlensConfigEntry, async_add_entities: AddEntitiesCallback) -> None:

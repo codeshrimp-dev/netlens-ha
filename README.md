@@ -2,7 +2,7 @@
 
 # Netlens for Home Assistant
 
-A [Home Assistant](https://www.home-assistant.io/) integration for **[Netlens](https://github.com/Gatlarf/netlens)**, a self-hosted LAN scanner and network map. It brings Netlens' statistics and device presence into Home Assistant:
+A [Home Assistant](https://www.home-assistant.io/) integration for **[Netlens](https://github.com/codeshrimp-dev/netlens)**, a self-hosted LAN scanner and network map. It brings Netlens' statistics and device presence into Home Assistant:
 
 - **Network statistics** as sensors: devices, online, offline, new devices, network uptime, open ports, events, last scan time/duration/hosts.
 - **Health**: a *Problem* sensor that turns on when the last scan failed, no scan finished for 3 hours, or a Netlens plugin (router/hypervisor connector) is failing; a *Scan running* sensor.
@@ -25,7 +25,7 @@ It only reads from Netlens (one request per minute for everything) and never cha
 ### With HACS (recommended)
 
 1. In HACS open the menu (three dots) → **Custom repositories**.
-2. Add `https://github.com/Gatlarf/netlens-ha` with category **Integration**.
+2. Add `https://github.com/codeshrimp-dev/netlens-ha` with category **Integration**.
 3. Search for **Netlens** in HACS, download it, and **restart Home Assistant**.
 
 ### Manually
