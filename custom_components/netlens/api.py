@@ -28,7 +28,7 @@ class NetlensApiVersionError(NetlensError):
 
 
 def normalize_url(url: str) -> str:
-    """'192.168.0.189:8080' -> 'http://192.168.0.189:8080' (Netlens listens on plain HTTP unless you put a proxy in front)."""
+    """'192.168.0.222:8080' -> 'http://192.168.0.222:8080' (Netlens listens on plain HTTP unless you put a proxy in front)."""
     url = url.strip()
     if "://" not in url:
         url = "http://" + url

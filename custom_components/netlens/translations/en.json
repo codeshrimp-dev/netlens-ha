@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Connect to Netlens",
-        "description": "Enter the address of your Netlens (for example http://192.168.0.189:8080) and an API token (create one in Netlens under Settings > Users & tokens; a read-only viewer user is enough). Older installs can use their NETLENS_TOKEN.",
+        "description": "Enter the address of your Netlens (for example http://192.168.0.222:8080) and an API token (create one in Netlens under Settings > Users & tokens; a read-only viewer user is enough). Older installs can use their NETLENS_TOKEN.",
         "data": {
           "url": "Netlens URL",
           "token": "Access token",

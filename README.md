@@ -38,7 +38,7 @@ Copy the folder `custom_components/netlens` of this repository into the `custom_
 
 | Field | Meaning |
 |---|---|
-| Netlens URL | for example `http://192.168.0.189:8080` (without `http://` it is added) |
+| Netlens URL | for example `http://192.168.0.222:8080` (without `http://` it is added) |
 | Access token | an **API token of a read-only viewer user** (Netlens 0.2.50 and later; recommended), or the `NETLENS_TOKEN` of an older install: create the user and token under *Settings → Users & tokens* in Netlens, so Home Assistant can look but never change anything |
 | Verify the TLS certificate | only matters for `https` (for example behind a reverse proxy with a self-signed certificate) |
 

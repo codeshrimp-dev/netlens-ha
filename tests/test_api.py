@@ -13,7 +13,7 @@ URL = "http://netlens.test:8080"
 
 
 @pytest.mark.parametrize("raw,expected", [
-    ("192.168.0.189:8080", "http://192.168.0.189:8080"),
+    ("192.168.0.222:8080", "http://192.168.0.222:8080"),
     (" http://nl.lan:8080/ ", "http://nl.lan:8080"),
     ("https://nl.example.com/netlens/", "https://nl.example.com/netlens"),
 ])
